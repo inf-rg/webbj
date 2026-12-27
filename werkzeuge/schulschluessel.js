@@ -1,7 +1,7 @@
 // Schlüsseldatei für den Schulserver erzeugen (41.6, siehe schutz.js).
 //   node werkzeuge/schulschluessel.js > schluessel.json                 neuer Schlüssel
 //   node werkzeuge/schulschluessel.js alte-schluessel.json > neu.json   Schlüssel wechseln, alte bleiben gültig
-// Die Datei kommt auf den Schulserver (Standard: https://inf-rg.de/webbj/schluessel.json), nicht ins Repository.
+// Die Datei kommt auf den Schulserver (Standard: https://www.rhein-gymnasium-koeln.de/webbj/schluessel.json), nicht ins Repository.
 // Damit WebBJ sie von GitHub Pages aus lesen darf, braucht der Ordner auf dem Server eine .htaccess mit:
 //   Header set Access-Control-Allow-Origin "*"
 //   Header set Cache-Control "no-store"

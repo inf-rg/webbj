@@ -30,7 +30,7 @@
 (function (root) {
 const MAGIC = 'WBJ-GESCHUETZT 1\n';
 const FORMAT = 'webbj-schulschluessel';
-const URL_STANDARD = 'https://inf-rg.de/webbj/schluessel.json';
+const URL_STANDARD = 'https://www.rhein-gymnasium-koeln.de/webbj/schluessel.json';
 const STORE_KEY = 'javawerkbank.schulschluessel.v1';
 const ERSATZ_TEXT = 'WebBJ-Ersatzschluessel-v1 (steht im Quelltext, nur eine Huerde)';
 const EXT = '.wbj';
