@@ -59,7 +59,7 @@ Grenze: Die Schüler-App läuft auf dem Gerät des Schülers. Wer den öffentlic
 
 Solange ein Kurs-Code gilt, speichert „Als ZIP herunterladen“ eine verschlüsselte `.wbj`-Datei statt der offenen ZIP (`schutz.js`). Den Schlüssel holt die Werkbank vom Schulserver; nur die Werkbank und die Lehrerversion öffnen die Datei. Ist der Server nicht erreichbar, nimmt sie den im Browser gemerkten Schlüssel, und auf einem Gerät ohne jeden Kontakt zum Server einen eingebauten Ersatzschlüssel (das wird vermerkt). Gespeichert wird also immer.
 
-Einrichten: `node werkzeuge/schulschluessel.js > schluessel.json` erzeugt die Schlüsseldatei (zum Wechseln die alte Datei als Argument angeben, frühere Schlüssel bleiben gültig). Sie gehört auf den Schulserver, Standard `https://inf-rg.de/webbj/schluessel.json` (`URL_STANDARD` in `schutz.js`), nicht in dieses Repository. Der Ordner braucht eine `.htaccess` mit `Header set Access-Control-Allow-Origin "*"` und `Header set Cache-Control "no-store"`.
+Einrichten: `node werkzeuge/schulschluessel.js > schluessel.json` erzeugt die Schlüsseldatei (zum Wechseln die alte Datei als Argument angeben, frühere Schlüssel bleiben gültig). Sie gehört auf den Schulserver, Standard `https://www.rhein-gymnasium-koeln.de/webbj/schluessel.json` (`URL_STANDARD` in `schutz.js`), nicht in dieses Repository. Der Ordner braucht eine `.htaccess` mit `Header set Access-Control-Allow-Origin "*"` und `Header set Cache-Control "no-store"`.
 
 Grenze: Wer im Browser mitliest, sieht den Schlüssel. Das ist eine Hürde gegen Entpacken und Bearbeiten außerhalb der Werkbank, kein Fälschungsschutz.
 
